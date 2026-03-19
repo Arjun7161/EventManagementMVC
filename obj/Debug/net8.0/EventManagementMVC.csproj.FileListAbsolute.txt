@@ -173,3 +173,4 @@ C:\Users\Arjun\source\repos\EventManagementMVC\EventManagementMVC\obj\Debug\net8
 C:\Users\Arjun\source\repos\EventManagementMVC\EventManagementMVC\obj\Debug\net8.0\EventManagementMVC.genruntimeconfig.cache
 C:\Users\Arjun\source\repos\EventManagementMVC\EventManagementMVC\obj\Debug\net8.0\ref\EventManagementMVC.dll
 C:\Users\Arjun\source\repos\EventManagementMVC\EventManagementMVC\obj\Debug\net8.0\EventManagementMVC.sourcelink.json
+C:\Users\Arjun\source\repos\EventManagementMVC\EventManagementMVC\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
