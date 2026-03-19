@@ -1,0 +1,24 @@
+﻿@model EventManagementMVC.Models.Event
+
+<h2>Add Event</h2>
+
+<form asp-action="Create" method="post">
+    <label>Title:</label>
+    <input asp-for="Title" /><br />
+
+    <label>Description:</label>
+    <input asp-for="Description" /><br />
+
+    <label>Date:</label>
+    <input asp-for="Date" type="date" /><br />
+
+    <label>Time:</label>
+    <input asp-for="Time" type="time" /><br />
+
+    <label>Location:</label>
+    <input asp-for="Location" /><br />
+
+    <button type="submit">Save</button>
+</form>
+
+<a href="/Event">Back to List</a>
